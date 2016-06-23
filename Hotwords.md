@@ -1,0 +1,17 @@
+Type one of the following Action Words to filter your search and for quick access (e.g. run SomeTest will only search for tests and set a default action).
+
+
+| Action Word | Action                                                    | Example                    |
+|-------------|-----------------------------------------------------------|----------------------------|
+| run         | runs testcase                                             | run AbstractMergerTests    |
+| browse      | opens browser                                             | browse ALGActionWordFilter |
+| fileout     | generates a .st file in Resources of squeak image Folder  | fileout ALGAction          |
+| open        | opens tool                                                | open Dependency Browser    |
+| save        |                                                           |                            |
+| do          | DoIt action with given argument                           |                            |
+| inspect     | inspect given argument (object)                           | inspect Algernon           |
+| explore     | explore given argument (opens explore window)             | explore ALGCore            |
+| apropos     | display matching class comments                           | apropos anything           |
+| which       | display matching class comments                           | which anything             |
+| ?           | display matching class comments                           | ? anything                 |
+| =           | prints result of numeric expression | =2*3| 
