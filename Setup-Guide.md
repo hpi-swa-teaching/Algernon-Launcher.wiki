@@ -1,7 +1,7 @@
-#System requirements
+##System requirements
 We officialy support only Squeak-4.6 and newer versions of Squeak.
 
-#Installation Instructions
+##Installation Instructions
 We recommend to drag and drop the [.sar-File](https://github.com/HPI-SWA-Teaching/SWT16-Project-06/releases/latest) into your image and then click "install sar file".  
 ###~ or ~
 If you don't want to wait for the next release:  
@@ -15,7 +15,7 @@ If you don't want to wait for the next release:
        load
 ```
 
-# Activate Algernon
+## Activate Algernon
 1. Activate the panel in the preferences:
   ```
   Tools > Preferences > Algernon
@@ -31,6 +31,6 @@ If you don't want to wait for the next release:
   ```
   Tools > Preferences > Algernon
   ```
-#Previous versions
+##Previous versions
 [Here](https://github.com/HPI-SWA-Teaching/SWT16-Project-06/releases) you can find older versions of Algernon. 
 
