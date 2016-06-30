@@ -14,4 +14,4 @@ Type one of the following Action Words to filter your search and for quick acces
 | apropos     | display matching class comments                           | apropos anything           |
 | which       | display matching class comments                           | which anything             |
 | ?           | display matching class comments                           | ? anything                 |
-| =           | prints result of numeric expression | =2*3| 
+| =           | evaluates expression after '='                            | = 2*3                      | 
