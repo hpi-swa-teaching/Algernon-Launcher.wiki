@@ -3,13 +3,10 @@ The Architecture of Algernon :
 
 
 legend:
-|             |                   |
-|-------------|-------------------|
-|pink         | 0 software        |
-| yellow      | GUI               |
-| blue | application software |
-| green | technology software |
-
+* pink  -  0 software          
+* yellow - GUI                 
+* blue   - application software 
+* green  - technology software 
 
 Classification according to Siedersleben2004 (Moderne Software-Architektur. J. Siedersleben; dpunkt, 2004.)
 
