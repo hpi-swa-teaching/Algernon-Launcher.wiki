@@ -3,7 +3,7 @@ The Architecture of Algernon :
 
 
 legend:
-
+| | |
 |-------------|-------------------|
 |pink | 0 software |
 | yellow | GUI |
