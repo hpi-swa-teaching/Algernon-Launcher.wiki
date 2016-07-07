@@ -3,10 +3,10 @@ The Architecture of Algernon :
 
 
 legend:
-| | |
+|             |                   |
 |-------------|-------------------|
-|pink | 0 software |
-| yellow | GUI |
+|pink         | 0 software        |
+| yellow      | GUI               |
 | blue | application software |
 | green | technology software |
 
