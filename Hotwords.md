@@ -7,7 +7,7 @@ Type one of the following Action Words to filter your search and for quick acces
 | browse      | opens browser                                             | browse ALGActionWordFilter |
 | fileout     | generates a .st file in Resources of squeak image Folder  | fileout ALGAction          |
 | open        | opens tool                                                | open Dependency Browser    |
-| save        |                                                           |                            |
+| save        | saves to Repository with a working copy                   |                            |
 | do          | DoIt action with given argument                           |                            |
 | inspect     | inspect given argument (object)                           | inspect Algernon           |
 | explore     | explore given argument (opens explore window)             | explore ALGCore            |
