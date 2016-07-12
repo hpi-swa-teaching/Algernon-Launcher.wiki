@@ -13,5 +13,5 @@ Classification according to Siedersleben2004 (Moderne Software-Architektur. J. S
 Algernon is currently based on a **very** simple search procedure, which should probably adapted very soon.
 
 1. All searchable items are created in `ALGItemProvider initializeItems`
-2. When entering a search term the whole list is linearly matched with different `ALGItemFilter`'s
+2. When entering a search term the whole list is linearly matched with different `ALGItemFilter`s
 3. Matching results are displayed in the result list
