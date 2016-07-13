@@ -20,6 +20,10 @@ If you don't want to wait for the next release:
   ```
   Tools > Preferences > Algernon
   ```
+or execute
+  ```
+  Algernon activateAlgernon: true
+  ```
 
 2. Now you can toggle the Algernon panel using:
 
