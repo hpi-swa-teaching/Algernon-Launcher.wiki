@@ -15,7 +15,7 @@ If you don't want to wait for the next release:
        load
 ```
 
-## Activate Algernon
+## Activate Algernon (optional, if not installed using sar)
 1. Activate the panel in the preferences:
   ```
   Tools > Preferences > Algernon
