@@ -1,19 +1,21 @@
-##System requirements
-We officialy support only Squeak-4.6 and newer versions of Squeak.
+## System requirements
+We officialy support only Squeak-5.1 and newer versions of Squeak.
 
-##Installation Instructions
-We recommend to drag and drop the [.sar-File](https://github.com/HPI-SWA-Teaching/SWT16-Project-06/releases/latest) into your image and then click "install sar file".  
-###~ or ~
+## Installation Instructions
+We recommend to drag and drop the [.sar-File](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/releases/latest) into your image and then click "install sar file".  
+### ~ or ~
 If you don't want to wait for the next release:  
 1.   Make sure you have [metacello-work](https://github.com/dalehenrich/metacello-work) installed.  
 2.   Load the project by running the following in your workspace:  
 ``` smalltalk
     Metacello new
        baseline: 'Algernon';
-       repository: 'github://HPI-SWA-Teaching/SWT16-Project-06:master/packages';
+       repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:master/packages';
        onConflict: [:ex | ex allow];
        load
 ```
+### ~ or ~
+Use the [Squit-Browser](https://github.com/hpi-swa/Squot) to clone and load this repo directly into Squeak.
 
 ## Activate Algernon (optional, if not installed using sar)
 1. Activate the panel in the preferences:
@@ -35,6 +37,6 @@ or execute
   ```
   Tools > Preferences > Algernon
   ```
-##Previous versions
-[Here](https://github.com/HPI-SWA-Teaching/SWT16-Project-06/releases) you can find older versions of Algernon. 
+## Previous versions
+[Here](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/releases) you can find older versions of Algernon. 
 
