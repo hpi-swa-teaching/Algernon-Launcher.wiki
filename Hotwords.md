@@ -3,6 +3,7 @@ Type one of the following Action Words to filter your search and for quick acces
 
 | Action Word | Action                                                    | Example                    |
 |-------------|-----------------------------------------------------------|----------------------------|
+| help        | display help right inside Algernon                        | help                       |
 | run         | runs testcase                                             | run AbstractMergerTests    |
 | browse      | opens browser                                             | browse ALGActionWordFilter |
 | fileout     | generates a .st file in Resources of squeak image Folder  | fileout ALGAction          |
