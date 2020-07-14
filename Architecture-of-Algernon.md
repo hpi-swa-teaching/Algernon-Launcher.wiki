@@ -13,5 +13,7 @@ Classification according to Siedersleben2004 (Moderne Software-Architektur. J. S
 Algernon is currently based on a **very** simple search procedure, which should probably adapted very soon.
 
 1. All searchable items are created in `ALGItemProvider initializeItems`
-2. When entering a search term the whole list is linearly matched with different `ALGItemFilter`s
-3. Matching results are displayed in the result list
+2. When entering a search term, the fitting `ALGItemFilter` is selected. 
+3. The searching behavior depends on the filter (e. g. searching for class comments works differently), but by default a fuzzy matching algorithm (`ALGFuzzyMatcher`) is used to find all items that have all characters of the query in the right order. All items are assigned a score based on that.
+4. The `ALGSmartSorter` sorts these items based on the fuzzy matching score, how often they were seletced before and when.
+3. Matching results are displayed in the `ALGResultList`.
