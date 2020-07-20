@@ -21,7 +21,7 @@ If you have a version older than July 2020 you need to run the following code *i
 BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
 [ Metacello new
     baseline: 'Algernon';
-    repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:cleanup/packages';
+    repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:master/packages';
     onConflictUseIncoming;   
 	get;
     load. ] on: MetacelloSkipDirtyPackageLoad do: [:ex | ex resume: false. ].
