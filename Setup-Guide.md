@@ -12,6 +12,7 @@ If you don't want to wait for the next release:
        baseline: 'Algernon';
        repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:master/packages';
        onConflict: [:ex | ex allow];
+       get;
        load
 ```
 ### ~ or ~
