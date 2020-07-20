@@ -15,7 +15,8 @@ Metacello new
     get;
     load
 ```
-     If you have a version older than July 2020 you need to run the following code *instead*:
+If you have a version older than July 2020 you need to run the following code *instead*:
+
 ```smalltalk
 BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
 [ Metacello new
