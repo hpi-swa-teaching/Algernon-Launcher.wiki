@@ -8,17 +8,17 @@ If you don't want to wait for the next release:
 1.   Make sure you have [metacello-work](https://github.com/dalehenrich/metacello-work) installed.  
 2.   Load the project by running the following in your workspace:  
 ``` smalltalk
-    Metacello new
-       baseline: 'Algernon';
-       repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:master/packages';
-       onConflict: [:ex | ex allow];
-       get;
-       load
+Metacello new
+    baseline: 'Algernon';
+    repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:master/packages';
+    onConflict: [:ex | ex allow];
+    get;
+    load
 ```
      If you have a version older than July 2020 you need to run the following code *instead*:
 ```smalltalk
-BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
-	[ Metacello new
+    BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
+    [ Metacello new
        baseline: 'Algernon';
        repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:cleanup/packages';
        onConflictUseIncoming;   
