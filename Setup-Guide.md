@@ -17,13 +17,13 @@ Metacello new
 ```
      If you have a version older than July 2020 you need to run the following code *instead*:
 ```smalltalk
-    BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
-    [ Metacello new
-       baseline: 'Algernon';
-       repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:cleanup/packages';
-       onConflictUseIncoming;   
-	   get;
-       load. ] on: MetacelloSkipDirtyPackageLoad do: [:ex | ex resume: false. ].
+BaselineOfAlgernon compile: 'projectClass ^ Smalltalk at: #MetacelloCypressBaselineProject ifAbsent: [super projectClass]'.
+[ Metacello new
+    baseline: 'Algernon';
+    repository: 'github://HPI-SWA-Teaching/Algernon-Launcher:cleanup/packages';
+    onConflictUseIncoming;   
+	get;
+    load. ] on: MetacelloSkipDirtyPackageLoad do: [:ex | ex resume: false. ].
 ```
 ### ~ or ~
 Use the [Squit-Browser](https://github.com/hpi-swa/Squot) to clone and load this repo directly into Squeak.
