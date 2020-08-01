@@ -25,3 +25,10 @@ An `ALGType` represents a kind of search result result. For example classes and 
 1. Subclass `ALGType` to `ALGMyNewType`
 2. Implement `ALGMyNewType>>algertemList`. This method should return all things that algernon should search for. For example `ALGClassType>>algertemList` returns an `ALGItem` for each class in the image. Take a look at `ALGItem>>withAlgertype:` for how to create an `ALGItem` for your type.
 3. Add your new type to `ALGItemProvider>>initializeItems`. This method will be called when Algernon is first launched and will create all the items to search through, including your new ones.
+
+### Create a new filter
+Everytime you search something in Algernon, the items are matched by an `ALGItemFilter`. Normally this is done by the `ALGRegularFilter` that implements the fuzzy matching based on item name you are used to. But sometimes we want to have special logic around filtering. For example: If you enter a keyword like `open` you only want to see results that respond to that keyword. You might want to create your own filter. This is how to do it.
+
+1. Subclass `ALGItemFilter` to `ALGMyNewItemFilter`.
+2. Overwrite `ALGMyNewItemFilter>>filter:anItemCollection:given:aStringCollection`. The first argument will be the set of all items to filter through and the second will be the tokens of the input string. Here you can now filter how ever you like.
+3. Overwrite `ALGMyNewItemFilter>>helpTexts` and `ALGMyNewItemFilter>>keywords`. Here you define which keywords activate your filter and write the help texts for these keywords. These texts will be displayed by the `help` keyword. 
