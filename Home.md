@@ -1,7 +1,7 @@
 ## Welcome to the Algernon Launcher wiki!
 
 Here you can find a small documentation on how to [install](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/wiki/Setup-Guide) and use Algernon.  
-You can learn how to use [hotwords](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/wiki/Hotwords) and [search in classes](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/wiki/Full-Text-Search-in-Classes).
+You can learn how to use [keywords](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/wiki/keywords) and [search in classes](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/wiki/Full-Text-Search-in-Classes).
 
 
 ## What Is Algernon?
