@@ -1,7 +1,7 @@
-![here](https://cloud.githubusercontent.com/assets/10118059/16648499/9b26b992-4434-11e6-8a2f-74c9c2622de2.png)
+![here](https://user-images.githubusercontent.com/44369294/89326369-754c7f80-d68a-11ea-9fbb-c4ccc73b8d97.png)
 
 legend:
-* pink  -  0 software          
+* purple  -  0 software          
 * yellow - GUI                 
 * blue   - application software 
 * green  - technology software 
