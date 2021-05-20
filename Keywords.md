@@ -9,9 +9,6 @@ Type one of the following Action Words to filter your search and for quick acces
 | browse      | opens browser                                             | browse ALGActionWordFilter |
 | fileout     | generates a .st file in Resources of squeak image Folder  | fileout ALGAction          |
 | open        | opens app                                                 | open Dependency Browser    |
-| quit        | quits image without saving                                |                            |
-| save        | saves current image                                       |                            |
-| saveandquit | saves current image and closes it after saving            |                            |
 | do          | DoIt action with given argument                           |                            |
 | inspect     | inspect given argument (object)                           | inspect Algernon           |
 | explore     | explore given argument (opens explore window)             | explore ALGCore            |
