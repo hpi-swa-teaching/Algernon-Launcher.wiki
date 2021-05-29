@@ -14,3 +14,13 @@ Type one of the following Action Words to filter your search and for quick acces
 | explore     | explore given argument (opens explore window)             | explore ALGCore            |
 | which       | display matching class comments                           | which anything             |
 | =           | evaluates expression after '='                            | = 2*3 ; =Morph new openInWorld          | 
+
+Additionally, you can use the following actions on the windows in your workspace:
+
+| Action Word | Action                                                    | Example                    |
+|-------------|-----------------------------------------------------------|----------------------------|
+| front       | Bring a given window to the front                         | front SystemBrowser        |
+| expand      | Expand a given window from collapsed to contracted or from contracted to fullscreen | expand Workspace                  |
+| collapse    | Collapse a given window                                   | collapse TestRunner                           |
+| contract    | Contract a given window from fullscreen                   | contract SystemBrowser                           |
+| close       | Close a given window                                      | close GitBrowser                           |
