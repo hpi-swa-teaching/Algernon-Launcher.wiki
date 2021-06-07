@@ -1,7 +1,7 @@
 # Create a new kind of result
 
 1. Create a subclass of ALGType to create a new category in your results and therefore also a new kind
-2. Put a new icon for it into the ALGIconFactory (class side)
+2. If needed, add a new icon for it into the ALGIconFactory (class side)
 
 # Create a new action
 
