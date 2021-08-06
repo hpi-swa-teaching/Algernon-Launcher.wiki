@@ -7,6 +7,7 @@ You should be able to start Algernon right after the installation via Metacello 
    - You want to run a lot of tests? No problem, just open the TestRunner by searching for it. Or simply search for a TestCase and run it directly from the result list.
 4. To hide Algernon, doublepress Ctrl again, click somewhere else in the image outside of Algernon or press escape.
 5. If you want to quit Squeak, type 'saveandquit' (or 'quit' :^). 
+6. Stay Xtreme.
 
 [Here](https://vimeo.com/444866025) you can find a Screencast of Algernon.  
 If you are looking a fun trailer, you might be interested in [this](https://vimeo.com/444627009).
