@@ -2,7 +2,7 @@ You should be able to start Algernon right after the installation via Metacello 
 1. Doublepress Ctrl.
 2. See how Algernon opens. 
 3. - Search something, like the class ALGCore. You can either press enter to open a System Browser where you can discover the wonderful world of Smalltalk code or press tab to see interesting alternative actions. There you can see all current instances of the class, open an *existing* system browser and even browse the methods of the class (both instance and class methods!). If you search for a method name in the child menu, the methods of the class of your previous search will be found.
- - In the search field, you can also evaluate expressions and find all options from the world main dockingbar. Yes, also the nested ones. In all levels. (Except if they are deactivated, but we hope that this is what you expected as a user.) This means you can apply themes or switch languages right from Algernon.
+- In the search field, you can also evaluate expressions and find all options from the world main dockingbar. Yes, also the nested ones. In all levels. (Except if they are deactivated, but we hope that this is what you expected as a user.) This means you can apply themes or switch languages right from Algernon.
  - You want to run a lot of tests? No problem, just open the TestRunner by searching for it. Or simply search for a TestCase and run it directly from the result list.
 4. To hide Algernon, doublepress Ctrl again, click somewhere else in the image outside of Algernon or press escape.
 5. If you want to quit Squeak, type 'saveandquit' (or 'quit' :^). 
