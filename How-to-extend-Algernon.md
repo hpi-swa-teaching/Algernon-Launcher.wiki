@@ -11,7 +11,7 @@ Actions are always defined for a specific ALGType.
 2. In this method specify the target as an argument and specify the constants shown below
 3. In your ALGType add your new action creation method to createListOfAlgeractions
 
-```
+```Smalltalk
 ALGAction
 	withName: 'ACTION_NAME' 
 	rank: A_NUMBER "the higher the further at the top"
@@ -20,10 +20,19 @@ ALGAction
 	args: ARRAY_OF_ARGUMENTS_FOR_THAT_SELECTOR_TO_CALL
 ```
 
+# Update Configuration
+
+Execute the following two lines to update the run-time state:
+
+```Smalltalk
+ALGItemProvider initializeItems.
+ALGInstallation someInstance cleanup.
+```
+
 ## Examples
 
 ### ALGClassType
-```
+```Smalltalk
 createActionExploreFor: aClass
 
 	^ ALGAction
@@ -34,7 +43,7 @@ createActionExploreFor: aClass
 			args: (OrderedCollection with: [ :instance | instance explore ])
 ```
 ### ALGCategoryType
-```
+```Smalltalk
 createActionBrowseNewFor: aCategory
 
 	^ ALGAction
