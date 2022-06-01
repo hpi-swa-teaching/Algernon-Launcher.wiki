@@ -53,3 +53,13 @@ or execute
 [Here](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/releases) you can find older versions of Algernon. 
 
 ## Setup Google Web Search
+To enable the power of searching the whole WWW with Algernon follow the next steps. We decided to use the [Google Custom Search JSON API](https://developers.google.com/custom-search/v1/overview) because it offeres 10.000 request a day for its free tier users. We might add other search engine provider in the future.
+
+1. Create a Google Account if you don't already have one. [Link](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp)
+2. Obtain an API key. Visit [this](https://developers.google.com/custom-search/v1/overview#api_key) website and click on the button that says "Get A Key". When you are logged into your Google account, you will be prompted to either create a new project or select an existing project. We recommend that you simply create a new project and name it **Algernon**, for example (but the name is not important). Click on "Next" and then "Show key". Finally your key is displayed. It should look something like this `AIzaSyBdJ88HN7LTGkHHK5whfaVv8a5ozlx2Eg4`.
+3. Create a new Programmable Search Engine and obtain the search engine id. (At the time of writing this tutorial, the new Google Control Panel is just a preview. When you land on the old panel, just click the "Show Preview" button.) Open your [Google Control Panel](https://cse.google.com/all) and click on "Add". Fill in the form like this: ![Screenshot 2022-06-01 113917](https://user-images.githubusercontent.com/25822520/171375487-2b340aea-6b49-49b3-acb6-059b01260776.png)  
+Click on "Create" and then "Customize". You can now copy your search engine id from the overview.
+4. Enter the API Key and search engine id into the two preference fields inside Squeak and click save.
+
+You are done 🎉 You can now just type **web** followed something you want to search inside Algernon.
+
