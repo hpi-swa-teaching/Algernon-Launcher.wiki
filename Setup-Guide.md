@@ -55,7 +55,7 @@ or execute
 ## Setup Google Web Search
 **=== THIS FEATURE IS IN DEVELOPMENT RIGHT NOW AND NOT WORKING YET! ===**
 
-To enable the power of searching the whole WWW with Algernon follow the next steps. We decided to use the [Google Custom Search JSON API](https://developers.google.com/custom-search/v1/overview) because it offeres 10.000 request a day for its free tier users. We might add other search engine provider in the future.
+To enable the power of searching the whole WWW with Algernon follow the next steps. We decided to use the [Google Custom Search JSON API](https://developers.google.com/custom-search/v1/overview) because it offeres 100 request a day for its free tier users. We might add other search engine provider in the future.
 
 1. Create a Google Account if you don't already have one. [Link](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp)
 2. Obtain an API key. Visit [this](https://developers.google.com/custom-search/v1/overview#api_key) website and click on the button that says "Get A Key". When you are logged into your Google account, you will be prompted to either create a new project or select an existing project. We recommend that you simply create a new project and name it **Algernon**, for example (but the name is not important). Click on "Next" and then "Show key". Finally your key is displayed. It should look something like this `AIzaSyBdJ88HN7LTGkHHK5whfaVv8a5ozlx2Eg4`.
