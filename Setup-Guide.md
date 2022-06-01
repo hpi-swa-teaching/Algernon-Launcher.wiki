@@ -52,3 +52,4 @@ or execute
 ## Previous versions
 [Here](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/releases) you can find older versions of Algernon. 
 
+## Setup Google Web Search
