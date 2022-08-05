@@ -53,7 +53,6 @@ or execute
 [Here](https://github.com/HPI-SWA-Teaching/Algernon-Launcher/releases) you can find older versions of Algernon. 
 
 ## Setup Google Web Search
-**=== THIS FEATURE IS IN DEVELOPMENT RIGHT NOW AND NOT WORKING YET! ===**
 
 To enable the power of searching the whole WWW with Algernon follow the next steps. We decided to use the [Google Custom Search JSON API](https://developers.google.com/custom-search/v1/overview) because it offeres 100 request a day for its free tier users. We might add other search engine provider in the future.
 
